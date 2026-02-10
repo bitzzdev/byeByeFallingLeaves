@@ -73,6 +73,6 @@ bye bye falling leaves/
 ---
 
 ## 📜 License
-MIT
+MIT,
 Free to use, modify, and redistribute.  
 Credit is appreciated but not required.
