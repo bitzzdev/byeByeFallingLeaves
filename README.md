@@ -1,78 +1,59 @@
-# 🛑 Bye Bye Falling Leaves
+# Bye Bye Falling Leaves
 
-**Bye Bye Falling Leaves** is a lightweight Minecraft Java resource pack that completely removes all falling leaf particles from the game — including cherry blossom petals. It’s designed for players who want cleaner visuals, less distraction, and a calmer gameplay experience without changing any mechanics.
+Bye Bye Falling Leaves is a lightweight Minecraft Java resource pack that completely removes all falling leaf and cherry blossom petal particles. It provides clean visuals and reduces visual distraction without modifying any gameplay mechanics.
 
----
+Developed and maintained by Dev Borah ([@bitzzdev](https://github.com/bitzzdev)).
 
-## ✨ Features
+## Features
 
-- 🚫 Removes **all falling leaf particles**
-- 🌸 Disables **cherry blossom petal particles**
-- 🎮 No gameplay changes — visuals only
-- 🧠 Zero performance impact
-- 📦 Vanilla-compatible (no mods required)
+- Removes all falling leaf particles across standard biomes.
+- Disables cherry blossom petal particles in cherry grove biomes.
+- Visuals only: no gameplay modifications or entity changes.
+- Zero performance overhead: pure client-side texture override.
+- Vanilla compatible: works without Fabric, Forge, or external mod loaders.
 
----
+## Purpose
 
-## 🎯 Why use this pack?
+Falling leaf particles can clutter the screen during:
 
-Falling leaf particles can be visually distracting, especially when:
-- Building detailed structures
-- Exploring cherry biomes
-- Recording videos or screenshots
-- Playing PvP or parkour
-- Preferring a minimal, clean aesthetic
+- Detailed building and architectural projects
+- Recording gameplay videos and screenshots
+- PvP and parkour gameplay where unobstructed sightlines matter
+- Clean, minimal aesthetic preferences
 
-This pack keeps the world intact — just without the extra particles.
+The pack leaves blocks and ambient lighting intact, turning off only the particle sprites.
 
----
+## Compatibility
 
-## 🧩 Compatibility
+- Platform: Minecraft Java Edition
+- Tested version: 1.21.11
+- Resource pack format: Modern format using `min_format` and `max_format`
+- Fully compatible alongside Iris shaders, OptiFine, and client-side optimization mods
 
-- **Minecraft Java Edition**
-- **Tested on:** 1.21.11
-- **Resource pack format:** New post-1.21.9 format (`min_format` / `max_format`)
-- Works alongside shaders and mods
+## Installation
 
----
+1. Download or clone this repository:
+   ```bash
+   git clone https://github.com/bitzzdev/byeByeFallingLeaves.git
+   ```
+2. Copy the pack folder or zip archive into your Minecraft resource packs directory:
+   - Linux: `~/.minecraft/resourcepacks/`
+   - macOS: `~/Library/Application Support/minecraft/resourcepacks/`
+   - Windows: `%appdata%\.minecraft\resourcepacks\`
+3. Launch Minecraft.
+4. Open Options, select Resource Packs, and move Bye Bye Falling Leaves to the active list on the right.
 
-## 📂 Installation
+## Technical details
 
-1. Download the resource pack
-2. Place the folder or ZIP into:
-~/.minecraft/resourcepacks/
+The pack replaces leaf particle textures (`leaves.png` and `cherry_leaves.png`) under `assets/minecraft/textures/particle/` with 100% transparent PNGs. This is the safest, most stable method to suppress particle rendering in pure vanilla Minecraft.
 
-3. Launch Minecraft
-4. Go to **Options → Resource Packs**
-5. Enable **Bye Bye Falling Leaves**
+## Connect
 
----
+- Creator: [Dev Borah](https://bitz.is-a.dev)
+- GitHub: [bitzzdev](https://github.com/bitzzdev)
+- Ko-fi: [bitzzdev](https://ko-fi.com/bitzzdev)
+- Reddit: [u/bitzzdev](https://www.reddit.com/user/bitzzdev/)
 
-## 📁 Folder Structure
+## License
 
-bye bye falling leaves/
-├── pack.mcmeta
-└── assets/
-└── minecraft/
-└── textures/
-└── particle/
-├── leaves.png
-└── cherry_leaves.png
-
-
-(All particle textures are fully transparent.)
-
----
-
-## 📝 Notes
-
-- Particles still technically spawn, but are fully invisible
-- This is the safest and cleanest way to disable particles using a resource pack
-- Compatible with multiplayer servers (client-side only)
-
----
-
-## 📜 License
-MIT,
-Free to use, modify, and redistribute.  
-Credit is appreciated but not required.
+MIT License. Free to use, modify, and redistribute.
